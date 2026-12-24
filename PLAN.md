@@ -275,3 +275,7 @@ Rehearsal cleanup (2026-12-24): rehearsal contract unpaused (empty, ID kept in `
 ## Remaining checks (2026-12-24)
 
 390 px: deposit form, odds calculator and FAQ (including the changed answers) fit, no horizontal scroll (the comparison table scrolls inside its own container). Not tested: wallet connected at 390 px (the Varial wallet was locked after the reboot). `TRUSTED_PROXY_HOPS` tested behind a local reverse proxy and in the no-proxy control (see THREAT_MODEL.md T11). `cargo deny` still compiling.
+
+## cargo deny (2026-12-24)
+
+`deny.toml` added; `cargo deny check` passes (advisories with the four reviewed exceptions, bans, licenses, sources).
