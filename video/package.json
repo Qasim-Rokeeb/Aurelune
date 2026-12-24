@@ -1,0 +1,24 @@
+{
+  "name": "aurelune-explainer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "30-45 second product explainer for Aurelune, built with Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "voice": "tsx scripts/voice.mts",
+    "render": "remotion render src/index.ts Explainer out/aurelune-explainer.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "kokoro-js": "1.2.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
+  }
+}
