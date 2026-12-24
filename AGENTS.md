@@ -47,7 +47,7 @@ PLAN.md                   Research, design decisions, verified addresses, milest
 | USDC (Blend test token, 7 decimals) | `CAQCFVLOBK5GIULPNZRGATJJMIZL5BSP7X5YJVMGCPTUEPFM4AVSRCJU` |
 | RPC | `https://soroban-testnet.stellar.org` |
 
-Admin identity `lottery-admin` and test user `lottery-alice` live in the Stellar CLI keystore (`~/.config/stellar/identity/`). Testnet only; never reuse these keys anywhere real.
+The live contract's admin is the 2-of-3 multisig account `msig-account` (`GBDGSAOR…MJYE`; runbook `ops/multisig-admin.md`; admin calls need two of `msig-key1/2/3`, so `lottery-admin` can no longer act as admin). Identities `lottery-admin`, `lottery-keeper`, `lottery-settler`, `msig-*` and test user `lottery-alice` live in the Stellar CLI keystore (`~/.config/stellar/identity/`). Testnet only; never reuse these keys anywhere real.
 
 ## Commands
 

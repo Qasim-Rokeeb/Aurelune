@@ -123,7 +123,7 @@ accumulators) so no cap is needed.
 
 ### T3. Admin can freeze draws or deposits (Medium, partly mitigated in v4)
 
-**v4 status:** draw interval is bounded to 60 s to 30 days and the constructor checks it; fallback grace to 60 s to 1 day (error 17). **Tested:** `admin_settings_are_bounded`, `constructor_rejects_an_out_of_range_interval`. Still open: the admin can pause and set the deposit cap to 0. Use a multisig admin (the handover procedure was rehearsed on testnet, see `ops/multisig-admin.md`; the live v4 admin is still a single key).
+**v4 status:** draw interval is bounded to 60 s to 30 days and the constructor checks it; fallback grace to 60 s to 1 day (error 17). **Tested:** `admin_settings_are_bounded`, `constructor_rejects_an_out_of_range_interval`. Still open: the admin can pause and set the deposit cap to 0. Use a multisig admin (the handover procedure was rehearsed on testnet, see `ops/multisig-admin.md`; the live v4 admin is now the 2-of-3 multisig account, handed over 2026-12-24).
 
 Original finding:
 

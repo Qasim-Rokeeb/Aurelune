@@ -55,4 +55,8 @@ auth; only a real submit proves a caller is rejected.
 ## Not covered
 
 Hardware wallets, recovering from a lost key (2 of 3 keys still work; replace the lost signer with `set-options`
-signed by two keys), and the live v4 contract (its admin is still `lottery-admin`).
+signed by two keys), and recovery if two keys are lost at once.
+
+## Live v4
+
+Handed over 2026-12-24: `admin()` on `no-loss-lottery-v4` is `GBDGSAORGIEWZFE37STQAKCOQGVVSSG6LHY2XQHTM4C4HJJAYJEWMJYE` (`msig-account`). Verified on the live contract: the old admin is rejected on a real submit; key1+key3 can act; key2 alone gets `TxBadAuth`; the keeper (a separate role) kept drawing (round 74 after the handover). To hand the role back, run `propose_admin` from the multisig and `accept_admin` from the target.

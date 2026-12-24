@@ -266,3 +266,7 @@ Rehearsed a 2-of-3 admin on a throwaway contract (`no-loss-lottery-rehearsal`); 
 ## Reboot test (2026-12-24)
 
 Host rebooted. `aurelune-keeper` restarted on its own (Linger=yes, unit enabled), committed and drew rounds 69 to 71 with committed secrets. Passed.
+
+## Git and live admin handover (2026-12-24)
+
+`git init` with a first commit (66 files; keys, env files, `target/` and `node_modules/` excluded; `.env.example` kept). Live v4 admin handed to the 2-of-3 multisig `msig-account`; verified on the live contract (see `ops/multisig-admin.md`). The keeper is unaffected and kept drawing.
