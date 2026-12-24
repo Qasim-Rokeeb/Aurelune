@@ -1,0 +1,18 @@
+# Aurelune
+
+> A no-loss savings lottery on Stellar testnet. Users deposit USDC; the interest it earns on Blend funds the prize; deposits are never spent on prizes and can be withdrawn at any time.
+
+## Machine-readable state
+- GET /api/lottery            JSON: totalPrincipal, prizePot, nextDrawTime (unix s), round, paused, depositorCount, recentWinners
+- GET /api/lottery?user=G...  same plus that account's `deposited` and `walletUsdc`
+All amounts are strings in USDC stroops (7 decimals; 10000000 = 1 USDC).
+
+## Contract (Soroban, testnet)
+- Lottery: CDPBOCUJ7YSE6Q7UVRWIQOK5YMYD7UUALKNXI4RER7K5EGBKUA4WCZDM
+- Functions: deposit(user, amount), withdraw(user, amount), draw(secret: Option<BytesN<32>>) [anyone; secret = admin's committed value, None allowed after the fallback grace], commit_draw(commitment) [keeper only], set_keeper(addr) [admin], keeper(), win_chance_bps(user) [odds in basis points; time-weighted: balance x time held since the last draw], prize_pot(), total_principal(), balance_of(user), depositors(), round(), round_result(round), next_draw_time(), is_paused(), set_paused(bool) [admin], set_draw_interval(seconds) [admin], set_deposit_cap(cap) [admin], set_fallback_grace(seconds) [admin], propose_admin(addr) [admin], accept_admin() [new admin], commitment(), deposit_cap(), fallback_grace(), admin()
+- Blend pool: CCEBVDYM32YNYCVNRXQKDFFPISJJCV557CDZEIRBEE4NCV4KHPQ44HGF
+- USDC: CAQCFVLOBK5GIULPNZRGATJJMIZL5BSP7X5YJVMGCPTUEPFM4AVSRCJU
+
+## For developers and agents
+- Repo guide: AGENTS.md at the repository root
+- Design decisions and status: PLAN.md

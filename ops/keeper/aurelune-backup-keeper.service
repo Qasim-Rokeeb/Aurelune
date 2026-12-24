@@ -1,0 +1,19 @@
+# Backup keeper (testnet): settles draws the primary keeper missed. Run it on a DIFFERENT host than the primary.
+# It never commits or reveals; it only calls `draw(None)` once a draw is overdue past the fallback grace.
+# Its key can be any funded account (identity "lottery-settler" here), not the keeper's and not the admin's.
+# Install:  cp ops/keeper/aurelune-backup-keeper.service ~/.config/systemd/user/
+#           systemctl --user daemon-reload && systemctl --user enable --now aurelune-backup-keeper
+[Unit]
+Description=Aurelune backup keeper (settle-only, Stellar testnet)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/home/qasim-rokeeb/Desktop/codingprojects/stellar-blockchain/web
+Environment=PATH=/home/qasim-rokeeb/.nvm/versions/node/v24.18.0/bin:/home/qasim-rokeeb/.cargo/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash -c 'KEEPER_SK="$$(stellar keys secret lottery-settler)" exec npx tsx scripts/keeper.mts --settle-only --watch --poll 30'
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target
