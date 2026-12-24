@@ -219,7 +219,7 @@ data such as winner addresses).
 
 ### T11. Public API abuse (Low, mitigated for spoofing)
 
-**Status:** the client id is now the Nth entry from the right of `x-forwarded-for` (N = `TRUSTED_PROXY_HOPS`, default 1), so a client can no longer pick its own bucket by writing to the header. **Tested** with a small script (spoofed left entry ignored; 1 hop, 2 hops, 0 hops and a missing header all behave). Set the variable to the number of proxies you really run, or the limit will group the wrong clients. Not tested behind a real proxy. The other gaps below remain.
+**Status:** the client id is now the Nth entry from the right of `x-forwarded-for` (N = `TRUSTED_PROXY_HOPS`, default 1), so a client can no longer pick its own bucket by writing to the header. **Tested** with a small script (spoofed left entry ignored; 1 hop, 2 hops, 0 hops and a missing header all behave). Set the variable to the number of proxies you really run, or the limit will group the wrong clients. **Tested behind a real proxy (2026-12-24):** a local reverse proxy that appends `x-forwarded-for` was put in front of the app. With a different spoofed address on each of 75 requests, 60 passed and 15 got 429, so spoofing no longer evades the limit. Control without a proxy: at the default of 1 hop, a client that talks to the app directly CAN still spoof (75 of 75 passed), which is why a deployment with no proxy must set `TRUSTED_PROXY_HOPS=0` (then 60 passed and 15 got 429 even with spoofed headers). The other gaps below remain.
 
 Original finding:
 

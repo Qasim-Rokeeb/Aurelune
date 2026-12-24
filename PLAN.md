@@ -271,3 +271,7 @@ Host rebooted. `aurelune-keeper` restarted on its own (Linger=yes, unit enabled)
 
 `git init` with a first commit (66 files; keys, env files, `target/` and `node_modules/` excluded; `.env.example` kept). Live v4 admin handed to the 2-of-3 multisig `msig-account`; verified on the live contract (see `ops/multisig-admin.md`). The keeper is unaffected and kept drawing.
 Rehearsal cleanup (2026-12-24): rehearsal contract unpaused (empty, ID kept in `ops/multisig-admin.md`), its CLI alias removed. The `msig-*` keys stay: they now control the live v4 admin.
+
+## Remaining checks (2026-12-24)
+
+390 px: deposit form, odds calculator and FAQ (including the changed answers) fit, no horizontal scroll (the comparison table scrolls inside its own container). Not tested: wallet connected at 390 px (the Varial wallet was locked after the reboot). `TRUSTED_PROXY_HOPS` tested behind a local reverse proxy and in the no-proxy control (see THREAT_MODEL.md T11). `cargo deny` still compiling.
