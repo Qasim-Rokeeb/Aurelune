@@ -279,3 +279,7 @@ Rehearsal cleanup (2026-12-24): rehearsal contract unpaused (empty, ID kept in `
 ## cargo deny (2026-12-24)
 
 `deny.toml` added; `cargo deny check` passes (advisories with the four reviewed exceptions, bans, licenses, sources).
+
+## Vercel deployment (2026-12-24)
+
+Deployed `web/` with the Vercel CLI to project `aurelune` (team qasim-rokeeb's projects, Hobby). Because it was the project's first deployment, Vercel made it a PRODUCTION deployment (the request was a preview): public alias https://aurelune-tau.vercel.app (also aurelune-qasim-rokeebs-projects.vercel.app); the per-deployment URL is behind Vercel login. Checked on the public alias: pot loads from the RPC, no console errors, no sideways scroll at 390 px, security headers present, /api/lottery matches the chain (v4, 880 USDC principal). No env vars were set (defaults are the testnet IDs); TRUSTED_PROXY_HOPS defaults to 1, which fits Vercel. The keeper still runs only on the local machine.
