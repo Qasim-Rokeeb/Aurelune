@@ -1,6 +1,7 @@
 # Multisig admin handover (testnet runbook)
 
 Rehearsed 2026-12-24 on a throwaway contract (`no-loss-lottery-rehearsal`, `CBEEO5SAYVTB6DCUME6CQBLOMGNDWTUQA6TIRK5O2KK5SL65GNXX25PS`).
+The rehearsal contract is unpaused and empty; its CLI alias was removed (use the contract ID). The `msig-*` keys are NOT leftovers: they control the live v4 admin.
 Testnet keys only. Never reuse any of these keys anywhere real.
 
 Identities (Stellar CLI keystore): `msig-account` (the admin account), `msig-key1`, `msig-key2`, `msig-key3` (the signers).

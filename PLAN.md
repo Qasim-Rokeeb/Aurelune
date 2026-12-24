@@ -270,3 +270,4 @@ Host rebooted. `aurelune-keeper` restarted on its own (Linger=yes, unit enabled)
 ## Git and live admin handover (2026-12-24)
 
 `git init` with a first commit (66 files; keys, env files, `target/` and `node_modules/` excluded; `.env.example` kept). Live v4 admin handed to the 2-of-3 multisig `msig-account`; verified on the live contract (see `ops/multisig-admin.md`). The keeper is unaffected and kept drawing.
+Rehearsal cleanup (2026-12-24): rehearsal contract unpaused (empty, ID kept in `ops/multisig-admin.md`), its CLI alias removed. The `msig-*` keys stay: they now control the live v4 admin.
