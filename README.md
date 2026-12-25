@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="web/public/brand/logo.svg" alt="Aurelune" height="64">
+<img src="docs/logo-on-white.svg" alt="Aurelune" height="84">
 
 # A lottery with no ticket to lose.
 
 **Aurelune is a no-loss savings lottery on Stellar.** You deposit USDC, a Soroban contract lends it out on [Blend](https://blend.capital), and the interest is paid to one saver each round. Your deposit is never spent on prizes, and you can take it back at any time.
 
-[**Try the live demo**](https://aurelune-tau.vercel.app) · [**Watch the video**](https://youtu.be/mjps2UkMvPY) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [What's real, and what isn't yet](#whats-real-and-what-isnt-yet)
+[**Try the live demo**](https://aurelune-tau.vercel.app) · [**Watch the video**](#demo) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [What's real, and what isn't yet](#whats-real-and-what-isnt-yet)
 
 ![Soroban](https://img.shields.io/badge/Soroban-SDK%2030-111?logo=stellar&logoColor=white)
 ![Network](https://img.shields.io/badge/network-Stellar%20testnet-eec643?labelColor=111)
@@ -22,9 +22,15 @@
 
 ## Demo
 
-[![Aurelune pitch video: hook, problem, solution, how it works, opportunity (silent preview, click for the full video with narration)](docs/demo.gif)](https://youtu.be/mjps2UkMvPY)
+<div align="center">
 
-The preview above plays the whole 56-second pitch silently. **[Watch it with narration on YouTube](https://youtu.be/mjps2UkMvPY)**. The narration is AI-generated, and the wallet popup is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
+<video src="docs/demo.mp4" poster="docs/demo-poster.png" controls muted playsinline width="860">
+  Your viewer can't play the video here. <a href="https://youtu.be/mjps2UkMvPY">Watch it on YouTube</a>.
+</video>
+
+</div>
+
+A 56-second pitch: hook, problem, solution, how it works, opportunity. Also on [YouTube](https://youtu.be/mjps2UkMvPY). The narration is AI-generated, and the wallet popup is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
 
 ## The problem
 
