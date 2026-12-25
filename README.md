@@ -22,9 +22,9 @@
 
 ## Demo
 
-[![Watch the 56-second pitch video: hook, problem, solution, how it works, opportunity](docs/demo-poster.png)](https://youtu.be/mjps2UkMvPY)
+[![Aurelune pitch video: hook, problem, solution, how it works, opportunity (silent preview, click for the full video with narration)](docs/demo.gif)](https://youtu.be/mjps2UkMvPY)
 
-A 56-second pitch on YouTube: [watch it here](https://youtu.be/mjps2UkMvPY). The narration is AI-generated, and the wallet popup in the video is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
+The preview above plays the whole 56-second pitch silently. **[Watch it with narration on YouTube](https://youtu.be/mjps2UkMvPY)**. The narration is AI-generated, and the wallet popup is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
 
 ## The problem
 
