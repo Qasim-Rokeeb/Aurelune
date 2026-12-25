@@ -6,7 +6,7 @@
 
 **Aurelune is a no-loss savings lottery on Stellar.** You deposit USDC, a Soroban contract lends it out on [Blend](https://blend.capital), and the interest is paid to one saver each round. Your deposit is never spent on prizes, and you can take it back at any time.
 
-[**Try the live demo**](https://aurelune-tau.vercel.app) · [**Watch the video**](https://youtu.be/mjps2UkMvPY) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [Honest scope](#honest-scope)
+[**Try the live demo**](https://aurelune-tau.vercel.app) · [**Watch the video**](https://youtu.be/mjps2UkMvPY) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [What's real, and what isn't yet](#whats-real-and-what-isnt-yet)
 
 ![Soroban](https://img.shields.io/badge/Soroban-SDK%2030-111?logo=stellar&logoColor=white)
 ![Network](https://img.shields.io/badge/network-Stellar%20testnet-eec643?labelColor=111)
@@ -18,7 +18,7 @@
 
 </div>
 
-> **Testnet demo.** No real money. "No-loss" depends on the Blend pool (see [Honest scope](#honest-scope)). Don't reuse any key from this repo anywhere real.
+> **Testnet demo.** No real money. "No-loss" depends on the Blend pool (see [What's real, and what isn't yet](#whats-real-and-what-isnt-yet)). Don't reuse any key from this repo anywhere real.
 
 ## Demo
 
@@ -103,7 +103,7 @@ curl localhost:3100/api/lottery
 
 Build the contract with `stellar contract build` (not `cargo build`). To try the real flow you need the Varial wallet (the renamed Freighter) on testnet, with test USDC from the Blend faucet. Faucet steps, the keeper (`npx tsx scripts/keeper.mts --dry-run`) and the live testnet check (`scripts/e2e-testnet.mts`) are in [AGENTS.md](AGENTS.md).
 
-## Honest scope
+## What's real, and what isn't yet
 
 | Real | Not (yet) |
 |---|---|
