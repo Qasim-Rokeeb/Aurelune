@@ -22,13 +22,7 @@
 
 ## Demo
 
-<div align="center">
-
-<video src="docs/demo.mp4" poster="docs/demo-poster.png" controls muted playsinline width="860">
-  Your viewer can't play the video here. <a href="https://youtu.be/mjps2UkMvPY">Watch it on YouTube</a>.
-</video>
-
-</div>
+https://github.com/user-attachments/assets/25492f8a-e43e-4bee-a52d-00d4ea07444d
 
 A 56-second pitch: hook, problem, solution, how it works, opportunity. Also on [YouTube](https://youtu.be/mjps2UkMvPY). The narration is AI-generated, and the wallet popup is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
 
