@@ -2,6 +2,7 @@
   "name": "aurelune-explainer",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "30-45 second product explainer for Aurelune, built with Remotion",
   "scripts": {
     "studio": "remotion studio src/index.ts",

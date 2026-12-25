@@ -23,7 +23,7 @@ allow = [
   "Unlicense",
   "Zlib",
 ]
-# Our own contract crate is unpublished (publish = false) and has no license field yet.
+# Our own contract crate is unpublished (publish = false) and licensed MIT.
 private = { ignore = true }
 
 [bans]

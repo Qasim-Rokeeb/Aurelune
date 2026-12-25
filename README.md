@@ -12,6 +12,7 @@
 ![Network](https://img.shields.io/badge/network-Stellar%20testnet-eec643?labelColor=111)
 ![Tests](https://img.shields.io/badge/contract%20tests-40%20passing-0b5d3b)
 ![Status](https://img.shields.io/badge/status-testnet%20demo-9b1c1c)
+![License](https://img.shields.io/badge/license-MIT-111)
 
 <img src="docs/screenshot.png" alt="The Aurelune app: deposit panel, live prize pot and the latest winners" width="860">
 
@@ -129,4 +130,4 @@ Idea source: the no-loss prize savings pattern of PoolTogether, and hackathon wi
 
 ## License
 
-No license has been chosen yet, so by default all rights are reserved. One will be added before the code is published.
+[MIT](LICENSE) © 2026 Qasim Rokeeb.
