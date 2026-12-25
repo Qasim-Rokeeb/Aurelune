@@ -6,7 +6,7 @@
 
 **Aurelune is a no-loss savings lottery on Stellar.** You deposit USDC, a Soroban contract lends it out on [Blend](https://blend.capital), and the interest is paid to one saver each round. Your deposit is never spent on prizes, and you can take it back at any time.
 
-[**Try the live demo**](https://aurelune-tau.vercel.app) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [Honest scope](#honest-scope)
+[**Try the live demo**](https://aurelune-tau.vercel.app) · [**Watch the video**](https://youtu.be/mjps2UkMvPY) · [How it works](#how-it-works) · [Run it locally](#run-it-locally) · [Honest scope](#honest-scope)
 
 ![Soroban](https://img.shields.io/badge/Soroban-SDK%2030-111?logo=stellar&logoColor=white)
 ![Network](https://img.shields.io/badge/network-Stellar%20testnet-eec643?labelColor=111)
@@ -19,6 +19,12 @@
 </div>
 
 > **Testnet demo.** No real money. "No-loss" depends on the Blend pool (see [Honest scope](#honest-scope)). Don't reuse any key from this repo anywhere real.
+
+## Demo
+
+[![Watch the 56-second pitch video: hook, problem, solution, how it works, opportunity](docs/demo-poster.png)](https://youtu.be/mjps2UkMvPY)
+
+A 56-second pitch on YouTube: [watch it here](https://youtu.be/mjps2UkMvPY). The narration is AI-generated, and the wallet popup in the video is a rebuilt illustration, not a recording of a real wallet. The video is built from code in [`video/`](video).
 
 ## The problem
 
